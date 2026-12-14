@@ -1,0 +1,6 @@
+{
+  "name": "Алтан Оргил — Шинэ Жилийн Урилга",
+  "description": "Уулс Заамар болон Шар Нарст ХХК-ийн хамтарсан Шинэ Жилийн Баярын Цэнгүүний дижитал урилга ба удирдлагын систем",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
